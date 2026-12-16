@@ -1,26 +1,27 @@
 {
-  "version": 2,
   "skills": {
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
-      "sourceType": "github",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f"
-    },
-    "git-conventional-commit": {
+    "conventional-commit": {
+      "commit": "ccff05f9a022d1430118aeb7bcb503fdd2c4492e",
+      "computedHash": "e33def650f567b1857c4b5ed4b10d896f695b184fbf6ef35aa06eb9b49b71d87",
+      "installMode": "copy",
+      "skillPath": "skills/conventional-commit/SKILL.md",
       "source": "aloilor/lean-coding-agent",
-      "commit": "32129fa815bf11b37aab1b6def738b313c73f45b",
-      "sourceType": "github",
-      "skillPath": "skills/git-conventional-commit/SKILL.md",
-      "computedHash": "575e943db1edb22729f08944867c0ddfc0800976c772c16fca4befa0aac24def"
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "57217cf86ba38148a57af9e90d14a4c049558330",
+      "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
     },
     "technical-writing": {
-      "source": "cursor/plugins",
       "commit": "7a583913eb1b8d1a0ee76753d1a2cf072e7b54f9",
-      "sourceType": "github",
+      "computedHash": "4a8b50628c064dc9cd1c6e7d4e7325c21ffd3572f52775d3a0381fd8a69259f7",
       "skillPath": "harness/pstack/claude-code/skills/technical-writing/SKILL.md",
-      "computedHash": "4a8b50628c064dc9cd1c6e7d4e7325c21ffd3572f52775d3a0381fd8a69259f7"
+      "source": "cursor/plugins",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
