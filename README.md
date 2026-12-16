@@ -52,7 +52,7 @@ The local build uses the [`github-pages`](https://github.com/github/pages-gem) g
 
 ## Writing a post
 
-Posts live in `_posts/` and must be named `YYYY-MM-DD-title-slug.md`. The date in the filename sets the publish date and feeds into the URL.
+Posts live in `_posts/` and must be named `YYYY-MM-DD-title-slug.md`. The date in the filename sets the publish date, and the slug sets the URL.
 
 Front matter is intentionally minimal — usually just a title and optional tags:
 
@@ -69,7 +69,7 @@ Your content here, written in kramdown-flavored Markdown (GFM input).
 
 Site-wide post defaults (single layout, author profile, read time, ToC, social share) are set under `defaults:` in `_config.yml`, so individual posts don't repeat them.
 
-Permalinks follow `/:categories/:title/`, so a post's URL derives from its front matter. Tags automatically populate the `/tags/` archive.
+Permalinks follow `/:categories/:title/`, where `:title` is the filename slug, not the front matter `title`. For example, `2024-11-18-hosting-backend-apis.md` is served at `/hosting-backend-apis/`. If you rename a published post, its old link breaks. Tags automatically populate the `/tags/` archive.
 
 ## Project structure
 
